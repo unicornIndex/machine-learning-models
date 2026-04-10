@@ -1,0 +1,23 @@
+{
+  "status": "OK",
+  "timestamp": "2024-01-26T10:00:00Z",
+  "model_name": "image_classifier_v2",
+  "model_version": "2.0",
+  "uptime_seconds": 3600,
+  "cpu_usage": 0.15,
+  "memory_usage_mb": 256,
+  "gpu_available": true,
+  "gpu_utilization": 0.05,
+  "requests_served": 1200,
+  "average_latency_ms": 50.2,
+  "error_rate": 0.001,
+  "dependencies": [
+    "tensorflow==2.10.0",
+    "numpy==1.23.0",
+    "scikit-learn==1.2.0"
+  ],
+  "custom_metrics": {
+    "data_quality_score": 0.95,
+    "model_accuracy": 0.92
+  }
+}
